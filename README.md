@@ -30,7 +30,6 @@ A complete courier operations platform built with **MongoDB, Express, React and 
 - [Available scripts](#available-scripts)
 - [Production build](#production-build)
 - [Deployment](#deployment)
-- [Publish to GitHub](#publish-to-github)
 - [Security notes](#security-notes)
 - [Limitations](#limitations)
 - [Author](#author)
