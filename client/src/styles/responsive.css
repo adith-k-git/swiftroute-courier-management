@@ -1,0 +1,1297 @@
+@media (max-width: 1150px) {
+  .hero-inner {
+    gap: 38px;
+  }
+
+  .hero-copy h1 {
+    font-size: clamp(3rem, 5.4vw, 4.6rem);
+  }
+
+  .floating-stat-a {
+    left: -20px;
+  }
+
+  .floating-stat-b {
+    right: -12px;
+  }
+
+  .hero-track-card {
+    padding: 22px;
+  }
+
+  .preview-steps {
+    font-size: 8.5px;
+  }
+
+  .ops-grid {
+    gap: 50px;
+  }
+
+  .footer-main {
+    grid-template-columns: 1.5fr 0.7fr 0.8fr 1.1fr;
+    gap: 30px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .sidebar {
+    transform: translateX(-102%);
+    transition: transform 0.25s ease;
+    box-shadow: 30px 0 80px -30px rgba(0, 0, 0, 0.5);
+  }
+
+  .sidebar.is-open {
+    transform: translateX(0);
+  }
+
+  .sidebar-close {
+    display: inline-flex;
+  }
+
+  .sidebar-overlay {
+    display: block;
+  }
+
+  .app-main {
+    margin-left: 0;
+  }
+
+  .mobile-menu-btn {
+    display: inline-flex;
+  }
+
+  .app-topbar {
+    padding: 0 24px;
+  }
+
+  .app-content {
+    padding: 26px 24px 60px;
+  }
+
+  .admin-stat-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .track-layout {
+    grid-template-columns: minmax(0, 1fr) 330px;
+  }
+
+  .booking-layout {
+    grid-template-columns: minmax(0, 1fr) 330px;
+  }
+
+  .booking-summary {
+    top: 85px;
+  }
+}
+
+@media (max-width: 960px) {
+  .hero {
+    padding: 60px 0 76px;
+  }
+
+  .hero-inner {
+    grid-template-columns: 1fr;
+    gap: 48px;
+  }
+
+  .hero-copy {
+    max-width: 700px;
+  }
+
+  .hero-copy h1 {
+    font-size: clamp(3.4rem, 9vw, 5rem);
+  }
+
+  .hero-visual {
+    width: 100%;
+    max-width: 560px;
+  }
+
+  .hero-track-card {
+    padding: 25px;
+  }
+
+  .floating-stat-a {
+    left: auto;
+    right: 20px;
+    bottom: -22px;
+  }
+
+  .floating-stat-b {
+    right: auto;
+    left: -18px;
+    top: 40px;
+  }
+
+  .how-grid,
+  .ops-grid {
+    grid-template-columns: 1fr;
+    gap: 44px;
+  }
+
+  .how-copy {
+    position: static;
+  }
+
+  .how-copy > p {
+    max-width: 620px;
+  }
+
+  .ops-mock {
+    max-width: 620px;
+    transform: none;
+  }
+
+  .service-grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .service-card.is-featured {
+    transform: none;
+  }
+
+  .service-card.is-featured:hover {
+    transform: translateY(-4px);
+  }
+
+  .service-perks {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .overview-grid,
+  .overview-grid-wide {
+    grid-template-columns: 1fr;
+  }
+
+  .agent-route-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .agent-side {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .booking-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .booking-summary {
+    position: static;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+  }
+
+  .booking-summary .summary-card > .btn {
+    display: none;
+  }
+
+  .booking-submit-mobile {
+    display: flex;
+  }
+
+  .track-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .track-aside {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .track-help-card {
+    grid-column: span 2;
+  }
+
+  .skeleton-grid,
+  .track-skeleton .skeleton-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .skeleton-side {
+    display: none;
+  }
+
+  .login-page {
+    grid-template-columns: 1fr;
+  }
+
+  .login-aside {
+    display: none;
+  }
+
+  .login-main {
+    min-height: 100vh;
+    padding: 40px 24px;
+  }
+}
+
+@media (max-width: 860px) {
+  .navbar-links {
+    display: none;
+  }
+
+  .navbar-toggle {
+    display: flex;
+  }
+
+  .navbar-mobile {
+    display: flex;
+  }
+
+  .navbar-inner {
+    min-height: 64px;
+    gap: 20px;
+  }
+
+  .navbar-actions {
+    margin-left: auto;
+  }
+
+  .navbar-dashboard {
+    display: none;
+  }
+
+  .app-heading {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+  .app-heading-actions {
+    width: 100%;
+    flex-wrap: wrap;
+  }
+
+  .admin-stat-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .fleet-summary {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .fleet-summary > div:nth-child(odd) {
+    border-left: 0;
+  }
+
+  .fleet-summary > div:nth-child(n + 3) {
+    border-top: 1px solid var(--line);
+  }
+
+  .page-band-inner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 25px;
+  }
+
+  .page-band-points {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 14px;
+  }
+
+  .track-band-grid {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 22px;
+  }
+
+  .track-band-form {
+    width: 100%;
+  }
+
+  .party-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .demo-shipment-list {
+    grid-template-columns: 1fr;
+  }
+
+  .demo-shipment {
+    border-right: 0;
+  }
+
+  .demo-shipment:nth-last-child(2) {
+    border-bottom: 1px solid var(--line);
+  }
+
+  .footer-main {
+    grid-template-columns: 1fr 1fr;
+    gap: 36px;
+  }
+
+  .footer-brand {
+    grid-column: span 2;
+  }
+
+  .footer-brand > p {
+    max-width: 520px;
+  }
+
+  .footer-demo {
+    grid-column: span 2;
+    max-width: 420px;
+  }
+
+  .footer-support {
+    grid-column: span 2;
+  }
+
+  .shipment-modal {
+    grid-template-columns: 1fr;
+  }
+
+  .shipment-modal-side {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+  }
+
+  .shipment-modal-side .side-card {
+    margin-bottom: 0;
+  }
+}
+
+@media (max-width: 720px) {
+  .container {
+    padding: 0 20px;
+  }
+
+  .section {
+    padding: 70px 0;
+  }
+
+  .section-head {
+    margin-bottom: 30px;
+  }
+
+  .split-head {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 18px;
+  }
+
+  .hero {
+    padding: 48px 0 65px;
+  }
+
+  .hero-copy h1 {
+    font-size: clamp(2.85rem, 12vw, 4rem);
+  }
+
+  .hero-lede {
+    font-size: 15px;
+  }
+
+  .hero-actions .btn {
+    flex: 1;
+    min-width: 165px;
+  }
+
+  .floating-stat {
+    display: none;
+  }
+
+  .track-card-foot {
+    font-size: 9px;
+  }
+
+  .proof-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px 0;
+    padding-top: 21px;
+    padding-bottom: 21px;
+  }
+
+  .proof-grid > div {
+    padding: 0 18px;
+  }
+
+  .proof-grid > div:nth-child(odd) {
+    border-left: 0;
+    padding-left: 0;
+  }
+
+  .how-step {
+    grid-template-columns: 28px 42px 1fr;
+    gap: 12px;
+    padding: 21px;
+  }
+
+  .how-icon {
+    width: 39px;
+    height: 39px;
+  }
+
+  .how-step h3 {
+    font-size: 17px;
+  }
+
+  .ops-section {
+    padding: 70px 0;
+  }
+
+  .ops-mock {
+    padding: 16px;
+  }
+
+  .cta-card {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 27px;
+    padding: 34px 28px;
+  }
+
+  .cta-actions {
+    width: 100%;
+  }
+
+  .page-band {
+    padding: 42px 0 46px;
+  }
+
+  .page-band h1 {
+    font-size: 2.4rem;
+  }
+
+  .booking-layout {
+    padding-bottom: 70px;
+  }
+
+  .booking-summary {
+    grid-template-columns: 1fr;
+  }
+
+  .form-section {
+    padding: 21px;
+  }
+
+  .service-options {
+    grid-template-columns: 1fr;
+  }
+
+  .service-option {
+    display: grid;
+    grid-template-columns: 42px 1fr auto;
+    grid-template-rows: auto auto;
+    column-gap: 11px;
+    align-items: center;
+  }
+
+  .service-option-top {
+    grid-row: span 2;
+    margin: 0;
+    display: contents;
+  }
+
+  .service-option-icon {
+    grid-row: span 2;
+    width: 42px;
+    height: 42px;
+  }
+
+  .service-radio {
+    display: none;
+  }
+
+  .service-option strong {
+    grid-column: 2;
+    align-self: end;
+    font-size: 15px;
+  }
+
+  .service-option small {
+    display: none;
+  }
+
+  .service-option-price {
+    grid-column: 3;
+    grid-row: 1;
+    margin: 0;
+    font-size: 16px;
+    align-self: end;
+  }
+
+  .service-option-note {
+    grid-column: 2 / 4;
+    font-size: 9.5px;
+  }
+
+  .success-card {
+    padding: 32px 22px;
+  }
+
+  .success-facts {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .booking-success-page {
+    padding: 45px 0 70px;
+  }
+
+  .track-search-band {
+    padding: 55px 0 48px;
+  }
+
+  .track-search-inner > p {
+    font-size: 14px;
+  }
+
+  .track-info-grid {
+    grid-template-columns: 1fr;
+    gap: 11px;
+  }
+
+  .track-info-card {
+    display: grid;
+    grid-template-columns: 46px 1fr;
+    column-gap: 14px;
+    padding: 20px;
+  }
+
+  .track-info-card .info-icon {
+    grid-row: span 2;
+  }
+
+  .track-info-card h3 {
+    margin-top: 2px;
+  }
+
+  .track-info-card p {
+    margin-top: 3px;
+  }
+
+  .demo-panel-head {
+    padding: 19px;
+  }
+
+  .demo-shipment {
+    padding: 14px 17px;
+    flex-wrap: wrap;
+  }
+
+  .demo-shipment .status-badge {
+    margin-left: auto;
+  }
+
+  .track-help-line {
+    align-items: flex-start;
+    line-height: 1.55;
+  }
+
+  .track-page {
+    padding-top: 24px;
+    padding-bottom: 70px;
+  }
+
+  .track-overview-card,
+  .track-activity-card {
+    padding: 20px;
+  }
+
+  .status-note {
+    flex-wrap: wrap;
+  }
+
+  .status-note-time {
+    width: 100%;
+    margin-left: 47px;
+  }
+
+  .journey-route {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 13px;
+    padding: 17px;
+  }
+
+  .journey-end {
+    width: 100%;
+  }
+
+  .journey-end.align-right {
+    justify-content: flex-start;
+    text-align: left;
+  }
+
+  .journey-line {
+    width: 100%;
+    height: 20px;
+    margin-left: 4px;
+  }
+
+  .journey-truck {
+    left: 50%;
+  }
+
+  .track-meta-row {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .track-aside {
+    grid-template-columns: 1fr;
+  }
+
+  .track-help-card {
+    grid-column: auto;
+  }
+
+  .progress-label {
+    font-size: 9px;
+    white-space: normal;
+    max-width: 70px;
+  }
+
+  .track-id-line h2 {
+    font-size: 18px;
+  }
+
+  .track-band h1 {
+    font-size: 1.9rem;
+  }
+
+  .track-band-form .track-form-row {
+    flex-wrap: wrap;
+  }
+
+  .track-band-form .track-form-input {
+    flex-basis: 100%;
+  }
+
+  .track-band-form .btn {
+    width: 100%;
+  }
+
+  .track-not-found {
+    padding: 30px 20px;
+    margin-top: 22px;
+  }
+
+  .shipment-modal-side {
+    grid-template-columns: 1fr;
+  }
+
+  .detail-info-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .facts-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .modal-backdrop {
+    padding: 12px;
+  }
+
+  .modal {
+    max-height: calc(100vh - 24px);
+    border-radius: 18px;
+  }
+
+  .modal-head {
+    padding: 16px 18px;
+  }
+
+  .modal-body {
+    padding: 18px;
+  }
+
+  .modal-title-tracking {
+    font-size: 14px;
+  }
+
+  .agent-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .agent-side {
+    grid-template-columns: 1fr;
+  }
+
+  .route-panel {
+    padding: 17px;
+  }
+
+  .route-stop-card {
+    padding: 12px;
+  }
+
+  .route-stop-foot {
+    flex-wrap: wrap;
+  }
+
+  .app-topbar {
+    padding: 0 18px;
+    height: 58px;
+  }
+
+  .live-status small {
+    display: none;
+  }
+
+  .topbar-date {
+    display: none;
+  }
+
+  .app-content {
+    padding: 21px 18px 50px;
+  }
+
+  .app-heading h1 {
+    font-size: 1.7rem;
+  }
+
+  .admin-stat-grid {
+    gap: 11px;
+  }
+
+  .admin-stat-card {
+    padding: 16px;
+  }
+
+  .admin-stat-card > strong {
+    font-size: 27px;
+  }
+
+  .admin-stat-icon {
+    width: 31px;
+    height: 31px;
+    top: 14px;
+    right: 14px;
+  }
+
+  .admin-stat-icon svg {
+    width: 17px;
+    height: 17px;
+  }
+
+  .stat-foot {
+    font-size: 8.5px;
+  }
+
+  .stat-foot .rating-stars {
+    transform: scale(0.78);
+  }
+
+  .panel {
+    padding: 18px;
+  }
+
+  .status-panel-body {
+    gap: 16px;
+  }
+
+  .donut-chart {
+    width: 112px;
+    height: 112px;
+  }
+
+  .donut-center {
+    inset: 17px;
+  }
+
+  .shipments-toolbar {
+    flex-wrap: wrap;
+    gap: 9px;
+  }
+
+  .search-box {
+    max-width: none;
+    flex-basis: 100%;
+  }
+
+  .toolbar-count {
+    margin-left: 0;
+  }
+
+  .filter-pills {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    padding-bottom: 12px;
+  }
+
+  .filter-pill {
+    white-space: nowrap;
+  }
+
+  .top-agents-panel {
+    padding: 18px;
+  }
+
+  .fleet-summary > div {
+    padding: 14px;
+  }
+
+  .agents-callout {
+    padding: 12px 14px;
+  }
+
+  .agent-list-footnote {
+    align-items: flex-start;
+  }
+
+  .footer {
+    padding-top: 48px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    gap: 6px;
+  }
+}
+
+@media (max-width: 560px) {
+  .container {
+    padding: 0 17px;
+  }
+
+  .hero-copy h1 {
+    font-size: 2.7rem;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+  }
+
+  .hero-actions .btn {
+    width: 100%;
+  }
+
+  .hero-track-card {
+    padding: 18px;
+    border-radius: 20px;
+  }
+
+  .track-card-head h3 {
+    font-size: 20px;
+  }
+
+  .track-form-row {
+    flex-wrap: wrap;
+  }
+
+  .track-form-input {
+    flex-basis: 100%;
+    min-height: 47px;
+  }
+
+  .track-form .btn {
+    width: 100%;
+    min-height: 45px;
+  }
+
+  .preview-steps span:last-child {
+    display: none;
+  }
+
+  .preview-eta {
+    display: none;
+  }
+
+  .hero-trust {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .proof-grid strong {
+    font-size: 23px;
+  }
+
+  .service-perks {
+    grid-template-columns: 1fr;
+    gap: 7px;
+  }
+
+  .service-card {
+    padding: 23px;
+  }
+
+  .how-step {
+    grid-template-columns: 38px 1fr;
+    gap: 11px;
+  }
+
+  .how-number {
+    display: none;
+  }
+
+  .how-icon {
+    grid-row: span 2;
+  }
+
+  .how-step h3 {
+    font-size: 16px;
+  }
+
+  .ops-list {
+    font-size: 12px;
+  }
+
+  .ops-mock-stats strong {
+    font-size: 19px;
+  }
+
+  .ops-mock-row code {
+    font-size: 8.5px;
+  }
+
+  .cta-actions {
+    flex-direction: column;
+  }
+
+  .cta-actions .btn {
+    width: 100%;
+  }
+
+  .footer-main {
+    grid-template-columns: 1fr;
+    gap: 29px;
+  }
+
+  .footer-brand,
+  .footer-demo,
+  .footer-support {
+    grid-column: auto;
+  }
+
+  .navbar-actions .btn-lime {
+    display: none;
+  }
+
+  .navbar-mobile .btn-lime {
+    display: inline-flex;
+  }
+
+  .navbar-mobile {
+    padding-bottom: 17px;
+  }
+
+  .page-band h1 {
+    font-size: 2.1rem;
+  }
+
+  .page-band-points {
+    gap: 9px 14px;
+    font-size: 10px;
+  }
+
+  .form-section {
+    padding: 18px;
+    border-radius: 16px;
+  }
+
+  .party-card {
+    padding: 15px;
+  }
+
+  .form-section-head h2 {
+    font-size: 19px;
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .field-span-2 {
+    grid-column: auto;
+  }
+
+  .success-facts {
+    grid-template-columns: 1fr;
+  }
+
+  .success-actions {
+    flex-direction: column;
+  }
+
+  .success-actions .btn {
+    width: 100%;
+  }
+
+  .tracking-id-panel strong {
+    font-size: 17px;
+  }
+
+  .track-band {
+    padding-top: 18px;
+  }
+
+  .track-band-top {
+    padding-bottom: 17px;
+  }
+
+  .connection-pill {
+    font-size: 8.5px;
+  }
+
+  .track-id-line {
+    flex-wrap: wrap;
+  }
+
+  .track-id-line h2 {
+    font-size: 16px;
+  }
+
+  .track-overview-head .status-badge {
+    transform: scale(0.9);
+  }
+
+  .progress-rail {
+    left: 27px;
+    right: 27px;
+  }
+
+  .progress-label {
+    font-size: 8px;
+    max-width: 58px;
+  }
+
+  .progress-dot {
+    width: 29px;
+    height: 29px;
+  }
+
+  .progress-dot svg {
+    width: 14px;
+    height: 14px;
+  }
+
+  .tracking-progress {
+    padding-top: 23px;
+  }
+
+  .progress-rail {
+    top: 37px;
+  }
+
+  .timeline-head {
+    flex-direction: column;
+    gap: 1px;
+  }
+
+  .timeline li.is-latest .timeline-copy {
+    padding: 10px;
+  }
+
+  .timeline li {
+    gap: 11px;
+  }
+
+  .tracking-format {
+    font-size: 10px;
+  }
+
+  .login-panel {
+    max-width: 100%;
+  }
+
+  .login-heading h2 {
+    font-size: 1.9rem;
+  }
+
+  .login-back {
+    margin-bottom: 24px;
+  }
+
+  .app-heading-actions .btn {
+    flex: 1;
+  }
+
+  .admin-stat-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-stat-card {
+    padding: 17px;
+  }
+
+  .stat-kicker {
+    display: inline;
+    margin-left: 4px;
+    font-size: 8px;
+  }
+
+  .admin-stat-card > strong {
+    margin-top: 10px;
+  }
+
+  .fleet-summary {
+    grid-template-columns: 1fr;
+  }
+
+  .fleet-summary > div {
+    border-left: 0;
+    border-top: 1px solid var(--line);
+  }
+
+  .fleet-summary > div:first-child {
+    border-top: 0;
+  }
+
+  .shipment-route-hero {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+  }
+
+  .route-city {
+    width: 100%;
+  }
+
+  .route-city.align-right {
+    align-items: flex-start;
+    text-align: left;
+  }
+
+  .route-line {
+    height: 18px;
+  }
+
+  .route-line span {
+    display: none;
+  }
+
+  .route-line svg {
+    transform: rotate(90deg);
+    margin-left: 4px;
+  }
+
+  .shipment-modal .tracking-progress {
+    overflow: hidden;
+  }
+
+  .detail-block {
+    padding: 12px;
+  }
+
+  .facts-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .modal-head h2 {
+    font-size: 18px;
+  }
+
+  .modal-actions {
+    flex-direction: column-reverse;
+  }
+
+  .modal-actions .btn {
+    width: 100%;
+  }
+
+  .agent-card-stats strong {
+    font-size: 13px;
+  }
+
+  .agent-card-foot {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .route-stop {
+    grid-template-columns: 22px minmax(0, 1fr);
+    gap: 8px;
+  }
+
+  .route-seq {
+    width: 21px;
+    height: 21px;
+    font-size: 8px;
+  }
+
+  .route-group-head strong {
+    font-size: 11.5px;
+  }
+
+  .route-stop-head {
+    flex-wrap: wrap;
+  }
+
+  .route-stop-card h3 {
+    font-size: 14px;
+  }
+
+  .agent-route-layout {
+    margin-top: 12px;
+  }
+
+  .overview-grid {
+    margin-top: 12px;
+  }
+
+  .bar-chart {
+    gap: 6px;
+    height: 168px;
+  }
+
+  .bar-track {
+    height: 112px;
+  }
+
+  .status-panel-body {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .donut-chart {
+    margin: 2px auto;
+  }
+
+  .status-legend {
+    width: 100%;
+  }
+
+  .panel-head {
+    gap: 10px;
+  }
+
+  .panel-head h2 {
+    font-size: 17px;
+  }
+
+  .panel-chip {
+    font-size: 8.5px;
+  }
+
+  .chart-foot {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 5px;
+  }
+
+  .fleet-summary strong {
+    font-size: 18px;
+  }
+
+  .data-table th,
+  .data-table td {
+    padding: 10px 13px;
+  }
+
+  .toast-stack {
+    top: 12px;
+    right: 12px;
+    width: calc(100vw - 24px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

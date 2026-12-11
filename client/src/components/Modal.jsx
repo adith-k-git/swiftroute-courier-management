@@ -1,0 +1,41 @@
+import { useEffect } from 'react';
+import { createPortal } from 'react-dom';
+import { X } from 'lucide-react';
+
+export default function Modal({ open = true, title, subtitle, onClose, children, size = 'md' }) {
+  useEffect(() => {
+    if (!open) return undefined;
+
+    const onKeyDown = (event) => {
+      if (event.key === 'Escape') onClose?.();
+    };
+    const previousOverflow = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+    window.addEventListener('keydown', onKeyDown);
+
+    return () => {
+      document.body.style.overflow = previousOverflow;
+      window.removeEventListener('keydown', onKeyDown);
+    };
+  }, [open, onClose]);
+
+  if (!open) return null;
+
+  return createPortal(
+    <div className="modal-backdrop" onMouseDown={(event) => event.target === event.currentTarget && onClose?.()}>
+      <div className={`modal modal-${size}`} role="dialog" aria-modal="true" aria-label={title}>
+        <div className="modal-head">
+          <div>
+            {subtitle && <span className="modal-eyebrow">{subtitle}</span>}
+            <h2>{title}</h2>
+          </div>
+          <button type="button" className="icon-btn" onClick={onClose} aria-label="Close dialog">
+            <X size={20} />
+          </button>
+        </div>
+        <div className="modal-body">{children}</div>
+      </div>
+    </div>,
+    document.body
+  );
+}
