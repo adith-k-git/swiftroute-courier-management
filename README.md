@@ -206,7 +206,7 @@ Leave `MONGODB_URI` empty. The server starts an automatically managed MongoDB, s
 Create `server/.env` (this file is intentionally excluded from Git):
 
 ```env
-MONGODB_URI=mongodb://127.0.0.1:27017/swiftroute
+MONGODB_URI=mongodb:url
 # or mongodb+srv://<user>:<password>@<cluster>/swiftroute
 ```
 
@@ -220,12 +220,12 @@ Copy `server/.env.example` to `server/.env` and adjust as needed.
 
 | Variable | Default | Description |
 | --- | --- | --- |
-| `PORT` | `5000` | API port |
+| `PORT` | `default` | API port |
 | `NODE_ENV` | `development` | `development` / `production` / `test` |
 | `MONGODB_URI` | *(empty)* | MongoDB connection string. Empty = managed in-memory database |
 | `JWT_SECRET` | `swiftroute_dev_secret_change_me` | Secret used to sign JWTs — **change in production** |
 | `JWT_EXPIRES_IN` | `7d` | Token lifetime |
-| `CLIENT_URL` | `http://localhost:5173` | Allowed CORS origin(s), comma-separated |
+| `CLIENT_URL` | `default` | Allowed CORS origin(s), comma-separated |
 
 > **Note:** `.env` is listed in `.gitignore` and is not committed. Only `.env.example` is tracked so anyone can set up the project. The app runs with sensible defaults even without a `.env` file.
 
@@ -482,30 +482,6 @@ A single web service is the simplest deployment model.
 The server seeds demo users and shipments automatically when the database is empty. Use Atlas for persistence — the in-memory database is not durable and is not suitable for production.
 
 ---
-
-## Publish to GitHub
-
-The repository is already prepared with a `.gitignore` that excludes `node_modules/`, `dist/`, `.env`, logs and MongoDB binaries.
-
-```bash
-cd "C:\Users\adith\OneDrive\Documents\Default Project"
-
-git init
-git add .
-git commit -m "Initial commit: SwiftRoute courier management system"
-git branch -M main
-
-# create an empty repository on GitHub first, then:
-git remote add origin https://github.com/adith-k-git/swiftroute-courier-management.git
-git push -u origin main
-```
-
-Before pushing, confirm that no secrets are staged:
-
-```bash
-git status
-git ls-files | findstr /i ".env"
-```
 
 You should only see `server/.env.example` — never `server/.env`.
 
