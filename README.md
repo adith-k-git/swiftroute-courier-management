@@ -176,7 +176,7 @@ charges = base + perKg × max(1, ceil(weight))
 ### Installation
 
 ```bash
-git clone https://github.com/<your-username>/swiftroute-courier-management.git
+git clone https://github.com/adith-k-git/swiftroute-courier-management.git
 cd swiftroute-courier-management
 npm install
 ```
@@ -496,7 +496,7 @@ git commit -m "Initial commit: SwiftRoute courier management system"
 git branch -M main
 
 # create an empty repository on GitHub first, then:
-git remote add origin https://github.com/<your-username>/<repo-name>.git
+git remote add origin https://github.com/adith-k-git/swiftroute-courier-management.git
 git push -u origin main
 ```
 
@@ -533,13 +533,11 @@ You should only see `server/.env.example` — never `server/.env`.
 
 ## Author
 
-**Your Name**
+**Adith K**
 BCA Project — SwiftRoute Courier Management System
 
-- GitHub: [@your-username](https://github.com/your-username)
-- Email: you@example.com
-
-> Replace the author details and repository URL with your own before publishing.
+- GitHub: [@adith-k-git](https://github.com/adith-k-git)
+- Repository: [swiftroute-courier-management](https://github.com/adith-k-git/swiftroute-courier-management)
 
 ---
 
